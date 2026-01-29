@@ -1,0 +1,140 @@
+{
+  "auto_update": true,
+  "git_panel": {
+    "tree_view": true,
+  },
+  "vim_mode": false,
+  "auto_update_extensions": {
+    "http": false,
+  },
+  "edit_predictions": {
+    "mode": "eager",
+  },
+  "lsp_document_colors": "background",
+  "disable_ai": false,
+  "prettier": {
+    "allowed": true,
+  },
+  "inlay_hints": {
+    "enabled": true,
+    "show_type_hints": true,
+    "show_parameter_hints": true,
+    "show_other_hints": true,
+  },
+  "agent": {
+    "default_profile": "ask",
+    "always_allow_tool_actions": true,
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-4o",
+    },
+    "inline_alternatives": [
+      {
+        "provider": "copilot_chat",
+        "model": "claude-sonnet-4.5",
+      },
+      {
+        "provider": "zed.dev",
+        "model": "claude-haiku-4.5",
+      },
+      {
+        "provider": "zed.dev",
+        "model": "gemini-2.5-pro",
+      },
+    ],
+  },
+  "features": {
+    "edit_prediction_provider": "zed",
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 16,
+  "tab_size": 2,
+  "hard_tabs": false,
+  "theme": "One Light",
+  "icon_theme": "Material Icon Theme",
+  "autosave": "on_focus_change",
+  "format_on_save": "on",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "formatter": "auto",
+  "languages": {
+    "JavaScript": {
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.removeUnusedImports": true,
+      },
+    },
+    "TypeScript": {
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.removeUnusedImports": true,
+      },
+    },
+    "TSX": {
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.removeUnusedImports": true,
+      },
+    },
+  },
+  "git": {
+    "git_gutter": "tracked_files",
+    "inline_blame": {
+      "enabled": true,
+      "delay_ms": 800,
+    },
+    "gutter_debounce": 1000,
+  },
+  "lsp": {
+    "typescript-language-server": {
+      "initialization_options": {
+        "maxTsServerMemory": 8192,
+        "tsserver": {
+          "logLevel": "off",
+        },
+        "preferences": {
+          "includeInlayParameterNameHints": "none",
+          "includeInlayFunctionParameterTypeHints": false,
+          "includeInlayVariableTypeHints": false,
+          "includeInlayPropertyDeclarationTypeHints": false,
+          "includeInlayFunctionLikeReturnTypeHints": false,
+          "includeInlayEnumMemberValueHints": false,
+          "importModuleSpecifierPreference": "shortest",
+          "quotePreference": "single",
+          "includePackageJsonAutoImports": "on",
+          "noUnusedLocals": false,
+          "noUnusedParameters": false,
+        },
+      },
+    },
+    "tailwindcss-language-server": {
+      "settings": {
+        "classFunctions": ["cva", "cx"],
+        "experimental": {
+          "classRegex": [
+            "[cls|className|headerClassName|class]\\s\\:\\=\\s\"([^\"]*)",
+          ],
+        },
+      },
+    },
+  },
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/.svn",
+    "**/.hg",
+    "**/CVS",
+    "**/.DS_Store",
+    "**/Thumbs.db",
+    "**/.classpath",
+    "**/.settings",
+    "**/.next",
+    "**/.yarn",
+    "**/build",
+    "**/dist",
+    "**/out",
+    "**/coverage",
+    "**/.swc",
+    "**/.venv",
+    "**/venv",
+  ],
+}
